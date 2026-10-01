@@ -90,7 +90,7 @@ midi_validation.py    → validação de escala/tonalidade (Krumhansl-Schmuckler
 velocity_filter.py
 quantize.py
 check_validation.py    → classificação aceitar/revisar/descartar
-merge_midis.py          → MIDI multi-track final
+(sem soma)              → um MIDI por stem, entregues separados (ex.: voz_piano gera 2 MIDIs)
 ```
 
 Publica o resultado final na fila de eventos, consumida pelo Go.
